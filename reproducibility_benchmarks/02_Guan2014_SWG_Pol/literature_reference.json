@@ -1,0 +1,26 @@
+{
+  "id": "02",
+  "citation": "Guan et al., Opt. Lett. 39(15), 4514 (2014)",
+  "doi": "10.1364/ol.39.004514",
+  "platform": "220 nm SOI with PMMA Upper Cladding",
+  "geometry_um": {
+    "h": 0.22,
+    "w_ac": 0.5,
+    "w_b": 0.15,
+    "L_p": 0.44,
+    "L_b": 0.23,
+    "N": 20,
+    "L_t": 2.0,
+    "w_t": 0.26,
+    "n_Si": 3.455,
+    "n_SiO2": 1.445,
+    "n_PMMA": 1.481
+  },
+  "published_target": {
+    "n_TE_narrow_150nm": 1.447,
+    "n_TE_wide_500nm": 2.354,
+    "T_TE_1550nm_dB": -34.0,
+    "T_TM_1550nm_dB": -0.2,
+    "source": "p. 4515 & Fig. 3(a)"
+  }
+}

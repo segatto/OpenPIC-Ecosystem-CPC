@@ -1,0 +1,47 @@
+[
+  {
+    "id": "06",
+    "ref": "B06_Crossing",
+    "name": "SOI Waveguide Crossing (1.2x6.0 um)",
+    "metric": "Through T",
+    "os_val": 0.7688,
+    "t_os_s": 6.88,
+    "t_norm_s": 7.18
+  },
+  {
+    "id": "07",
+    "ref": "B07_EulerBend",
+    "name": "SOI 90-deg Compact Bend (R=4.0 um)",
+    "metric": "Bend T",
+    "os_val": 0.9954,
+    "t_os_s": 5.51,
+    "t_norm_s": 5.06
+  },
+  {
+    "id": "08",
+    "ref": "B08_AddDropMRR",
+    "name": "SOI Add-Drop MRR (R=5.0 um, g=160 nm)",
+    "metric": "FSR (nm)",
+    "os_val": 24.757,
+    "t_os_s": 73.41,
+    "t_norm_s": 7.7
+  },
+  {
+    "id": "09",
+    "ref": "B09_MMI1x4",
+    "name": "SOI 1x4 Broadcast MMI (8x32 um)",
+    "metric": "Total T",
+    "os_val": 0.498,
+    "t_os_s": 46.0,
+    "t_norm_s": 40.74
+  },
+  {
+    "id": "10",
+    "ref": "B10_ModeConv",
+    "name": "SOI TE0-TE1 Mode Converter (L=14 um)",
+    "metric": "Cross T",
+    "os_val": 0.6965,
+    "t_os_s": 7.08,
+    "t_norm_s": 8.35
+  }
+]

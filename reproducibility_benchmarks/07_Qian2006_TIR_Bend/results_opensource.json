@@ -1,0 +1,7 @@
+{
+  "solver": "PyMeep 2D MPI-12",
+  "eta_2D_air": 1.0017,
+  "eta_2D_SU8": 1.0011,
+  "t_dev_s": 12.88,
+  "t_norm_s": 7.21
+}

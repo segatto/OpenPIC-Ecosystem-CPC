@@ -1,0 +1,7 @@
+{
+  "solver": "femwell",
+  "neff_TE0_at_1.00um": 1.63755,
+  "neff_TE1_at_2.25um": 1.63361,
+  "neff_TE2_at_3.50um": 1.63217,
+  "elapsed_s": 9.48
+}

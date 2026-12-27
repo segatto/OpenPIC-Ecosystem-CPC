@@ -1,0 +1,11 @@
+{
+  "solver": "femwell + PyMeep 3D MPI-12",
+  "Lpi_1550nm_um": 23.607,
+  "Lpi_2000nm_um": 16.876,
+  "T_tot_1550nm": 0.9714,
+  "EL_1550nm_dB": 0.136,
+  "T_tot_2000nm": 0.9755,
+  "EL_2000nm_dB": 0.118,
+  "t_dev_s": 4772.42,
+  "t_norm_s": 5001.55
+}

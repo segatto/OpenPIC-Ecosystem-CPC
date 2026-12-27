@@ -1,0 +1,18 @@
+{
+  "id": "04",
+  "citation": "Zhu and Sun, OSA Continuum 1(1), 92 (2018)",
+  "doi": "10.1364/osac.1.000092",
+  "platform": "220 nm SOI",
+  "geometry_um": {
+    "h": 0.22,
+    "w1": 0.4,
+    "gap": 0.2,
+    "Ly": 1.6,
+    "Lx": 6.0,
+    "wavelength": 1.55
+  },
+  "published_target": {
+    "sbend_T_at_Lx6um": 0.99,
+    "source": "Fig. 2(b), p. 94"
+  }
+}

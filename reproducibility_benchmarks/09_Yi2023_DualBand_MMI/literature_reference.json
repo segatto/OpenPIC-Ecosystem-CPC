@@ -1,0 +1,20 @@
+{
+  "id": "09",
+  "citation": "Yi et al., Opt. Lett. (2023)",
+  "doi": "10.1364/ol.486428",
+  "platform": "220 nm SOI Dual-Band 1.55 / 2.0 um MMI Splitter",
+  "geometry_um": {
+    "h": 0.22,
+    "W_MMI": 3.1,
+    "L_MMI": 42.7,
+    "W_g": 0.45,
+    "W_t": 1.4,
+    "L_taper": 15.0,
+    "S": 1.7
+  },
+  "published_target": {
+    "EL_1550nm_dB": 0.21,
+    "EL_2000nm_dB": 0.32,
+    "source": "Table 2 & Fig. 4"
+  }
+}

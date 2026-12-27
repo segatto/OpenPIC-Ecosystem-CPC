@@ -1,0 +1,122 @@
+{
+  "B01_SiN_thick": {
+    "doi": "10.1364/optica.3.000020",
+    "title": "Photonic Damascene process for integrated high-Q microresonator based nonlinear photonics",
+    "authors": "Pfeiffer, Martin H. P. and Kordts, Arne and Brasch, Victor and Zervas, Michael and Geiselmann, Michael and Jost, John D. and Kippenberg, Tobias J.",
+    "journal": "Optica",
+    "year": 2016,
+    "volume": "3",
+    "issue": "1",
+    "pages": "20"
+  },
+  "B02_SOI_TM": {
+    "doi": "10.1364/ol.39.004514",
+    "title": "Low-loss ultracompact transverse-magnetic-pass polarizer with a silicon subwavelength grating waveguide",
+    "authors": "Guan, Xiaowei and Chen, Pengxin and Chen, Sitao and Xu, Peipeng and Shi, Yaocheng and Dai, Daoxin",
+    "journal": "Optics Letters",
+    "year": 2014,
+    "volume": "39",
+    "issue": "15",
+    "pages": "4514"
+  },
+  "B03_PN_Mod": {
+    "doi": "10.1364/ol.43.000403",
+    "title": "Silicon traveling-wave Mach\u2013Zehnder modulator under distributed-bias driving",
+    "authors": "Cong, Guangwei and Ohno, Morifumi and Maegami, Yuriko and Okano, Makoto and Yamada, Koji",
+    "journal": "Optics Letters",
+    "year": 2018,
+    "volume": "43",
+    "issue": "3",
+    "pages": "403"
+  },
+  "B04_MDM_Asym": {
+    "doi": "10.1364/osac.1.000092",
+    "title": "Silicon-based wavelength division multiplexer by exploiting mode conversion in asymmetric directional couplers",
+    "authors": "Zhu, Lin and Sun, Junqiang",
+    "journal": "OSA Continuum",
+    "year": 2018,
+    "volume": "1",
+    "issue": "1",
+    "pages": "92"
+  },
+  "B05_TFLN": {
+    "doi": "10.3788/col202220.011902",
+    "title": "Lithium niobate microring with ultra-high Q factor above 108",
+    "authors": "Gao, Renhong and Yao, Ni and Guan, Jianglin and Deng, Li and Lin, Jintian and Wang, Min and Qiao, Lingling and Fang, Wei and Cheng, Ya",
+    "journal": "Chinese Optics Letters",
+    "year": 2022,
+    "volume": "20",
+    "issue": "1",
+    "pages": "011902"
+  },
+  "B06_Crossing": {
+    "doi": "10.1364/oe.21.029374",
+    "title": "Ultralow loss single layer submicron silicon waveguide crossing for SOI optical interconnect",
+    "authors": "Ma, Yangjin and Zhang, Yi and Yang, Shuyu and Novack, Ari and Ding, Ran and Lim, Andy Eu-Jin and Lo, Guo-Qiang and Baehr-Jones, Tom and Hochberg, Michael",
+    "journal": "Optics Express",
+    "year": 2013,
+    "volume": "21",
+    "issue": "24",
+    "pages": "29374"
+  },
+  "B07_EulerBend": {
+    "doi": "10.1364/oe.14.006020",
+    "title": "Compact and low loss silicon-on-insulator rib waveguide 90\u00b0 bend",
+    "authors": "Qian, Yusheng and Kim, Seunghyun and Song, Jiguo and Nordin, Gregory P. and Jiang, Jianhua",
+    "journal": "Optics Express",
+    "year": 2006,
+    "volume": "14",
+    "issue": "13",
+    "pages": "6020"
+  },
+  "B08_AddDropMRR": {
+    "doi": "10.1109/jlt.2007.911098",
+    "title": "Silicon-on-Insulator Microring Add-Drop Filters With Free Spectral Ranges Over 30 nm",
+    "authors": "Xiao, Shijun and Khan, Maroof H. and Shen, Hao and Qi, Minghao",
+    "journal": "Journal of Lightwave Technology",
+    "year": 2008,
+    "volume": "26",
+    "issue": "2",
+    "pages": "228-236"
+  },
+  "B09_MMI1x4": {
+    "doi": "10.1143/jjap.43.5085",
+    "title": "1\u00d78 Cascaded Multimode Interference Splitter in Silicon-On-Insulator",
+    "authors": "Wang, Zhangtao and Fan, Zhongchao and Xia, Jinsong and Chen, Shaowu and Yu, Jinzhong",
+    "journal": "Japanese Journal of Applied Physics",
+    "year": 2004,
+    "volume": "43",
+    "issue": "8R",
+    "pages": "5085"
+  },
+  "B10_ModeConv": {
+    "doi": "10.1364/oe.22.022172",
+    "title": "Silicon nitride three-mode division multiplexing and wavelength-division multiplexing using asymmetrical directional couplers and microring resonators",
+    "authors": "Yang, Yue-De and Li, Yu and Huang, Yong-Zhen and Poon, Andrew W.",
+    "journal": "Optics Express",
+    "year": 2014,
+    "volume": "22",
+    "issue": "18",
+    "pages": "22172"
+  },
+  "PNN_Tait2017": {
+    "doi": "10.1038/s41598-017-07754-z",
+    "title": "Neuromorphic photonic networks using silicon photonic weight banks",
+    "authors": "Tait, Alexander N. and de Lima, Thomas Ferreira and Zhou, Ellen and Wu, Allie X. and Nahmias, Mitchell A. and Shastri, Bhavin J. and Prucnal, Paul R.",
+    "journal": "Scientific Reports",
+    "year": 2017,
+    "volume": "7",
+    "issue": "1",
+    "pages": null
+  },
+  "PNN_Tait2014": {
+    "doi": "10.1109/jlt.2014.2345652",
+    "title": "Broadcast and Weight: An Integrated Network For Scalable Photonic Spike Processing",
+    "authors": "Tait, Alexander N. and Nahmias, Mitchell A. and Shastri, Bhavin J. and Prucnal, Paul R.",
+    "journal": "Journal of Lightwave Technology",
+    "year": 2014,
+    "volume": "32",
+    "issue": "21",
+    "pages": "4029-4041"
+  }
+}

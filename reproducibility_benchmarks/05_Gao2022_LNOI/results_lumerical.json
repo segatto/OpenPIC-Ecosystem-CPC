@@ -1,0 +1,7 @@
+{
+  "solver": "Ansys Lumerical MODE",
+  "neff_1568nm": 2.0524,
+  "ng_1568nm": 2.33886,
+  "FSR_nm_R100um": 1.673,
+  "elapsed_s": 12.86
+}

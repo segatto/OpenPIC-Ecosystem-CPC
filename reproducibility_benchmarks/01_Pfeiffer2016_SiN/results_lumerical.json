@@ -1,0 +1,12 @@
+{
+  "solver": "Ansys Lumerical MODE",
+  "neff_1598nm": 1.88327,
+  "ng_1598nm": 2.11695,
+  "FSR_GHz": 94.701,
+  "mesh_convergence": {
+    "30nm": 1.883316,
+    "20nm": 1.883244,
+    "12nm": 1.883276
+  },
+  "elapsed_s": 43.58
+}

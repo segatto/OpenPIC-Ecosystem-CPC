@@ -1,0 +1,11 @@
+{
+  "solver": "Ansys Lumerical MODE",
+  "neff_rib_600_110": 2.66346,
+  "neff_strip_430": 2.30943,
+  "mesh_convergence": {
+    "20nm": 2.66244,
+    "12nm": 2.66346,
+    "8nm": 2.66233
+  },
+  "elapsed_s": 20.86
+}

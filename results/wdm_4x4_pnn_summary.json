@@ -1,0 +1,48 @@
+{
+  "mrr_meep": {
+    "lam0_nm": 1548.887,
+    "fwhm_nm": 1.0,
+    "p_drop_max": 0.3543
+  },
+  "mrr_lumerical": {
+    "lam0_nm": 1548.387,
+    "fwhm_nm": 0.999,
+    "p_drop_max": 0.3604
+  },
+  "iris_accuracy": {
+    "pymeep_train_pct": 94.17,
+    "pymeep_test_pct": 100.0,
+    "lumerical_transfer_test_pct": 100.0,
+    "lumerical_native_test_pct": 100.0
+  },
+  "monte_carlo": {
+    "sigma_0.05nm": {
+      "raw_mean_acc_pct": 99.94,
+      "raw_p10_acc_pct": 100.0,
+      "jax_mean_acc_pct": 100.0,
+      "jax_p10_acc_pct": 100.0
+    },
+    "sigma_0.15nm": {
+      "raw_mean_acc_pct": 94.96,
+      "raw_p10_acc_pct": 86.67,
+      "jax_mean_acc_pct": 100.0,
+      "jax_p10_acc_pct": 100.0
+    },
+    "sigma_0.30nm": {
+      "raw_mean_acc_pct": 80.49,
+      "raw_p10_acc_pct": 63.33,
+      "jax_mean_acc_pct": 100.0,
+      "jax_p10_acc_pct": 100.0
+    }
+  },
+  "gds": {
+    "gds_file": "/home/segatto/Projetos/pesquisa/OpenPIC-Ecosystem-CPC/results/wdm_4x4_pnn_accelerator.gds",
+    "width_um": 208.12,
+    "height_um": 95.92,
+    "area_mm2": 0.02,
+    "width_violations": 0,
+    "space_violations": 0,
+    "total_drc_violations": 0
+  },
+  "elapsed_s": 23.39
+}

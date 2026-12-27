@@ -1,0 +1,18 @@
+# Third-party copyrighted PDFs and extracted text (never push to public repo)
+artigos_referencia/
+
+# Large raw MNIST gzip downloads (auto-downloaded by step3_mnist_conv_jax_and_gds.py)
+wdm_conv_4x9_chip/mnist_data/
+
+# Python caches, logs, and temporary files
+__pycache__/
+*.pyc
+*.pyo
+*.log
+*.tmp
+.DS_Store
+*.tex
+*.aux
+*.bbl
+*.blg
+*.out

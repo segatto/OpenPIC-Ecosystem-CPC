@@ -1,0 +1,17 @@
+{
+  "id": "01",
+  "citation": "Pfeiffer et al., Optica 3(1), 20 (2016)",
+  "doi": "10.1364/optica.3.000020",
+  "platform": "Thick Si3N4 Photonic Damascene",
+  "geometry_um": {
+    "width": 1.5,
+    "height": 1.35,
+    "ring_radius": 238.0,
+    "wavelength": 1.598
+  },
+  "published_target": {
+    "FSR_GHz": 100.0,
+    "implied_ng": 2.0049,
+    "source": "Fig. 4(b), p. 23"
+  }
+}

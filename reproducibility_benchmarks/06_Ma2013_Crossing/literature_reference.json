@@ -1,0 +1,31 @@
+{
+  "id": "06",
+  "citation": "Ma et al., Opt. Express 21(24), 29374 (2013)",
+  "doi": "10.1364/oe.21.029374",
+  "platform": "220 nm SOI (2 um BOX, 2.3 um SiO2 clad)",
+  "geometry_um": {
+    "h": 0.22,
+    "L_taper": 4.5,
+    "w_spline_1550": [
+      0.5,
+      0.6,
+      0.95,
+      1.32,
+      1.44,
+      1.46,
+      1.466,
+      1.52,
+      1.58,
+      1.62,
+      1.76,
+      2.15,
+      0.5
+    ]
+  },
+  "published_target": {
+    "IL_1550nm_dB": -0.028,
+    "T_1550nm": 0.9936,
+    "crosstalk_dB_max": -37.0,
+    "source": "Table 1 & Fig. 2(a)"
+  }
+}

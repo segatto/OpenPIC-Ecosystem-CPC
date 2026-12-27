@@ -1,0 +1,6 @@
+{
+  "solver": "Ansys Lumerical 2D-FDTD",
+  "eta_2D_air": 0.9923,
+  "eta_2D_SU8": 0.9918,
+  "elapsed_s": 16.2
+}

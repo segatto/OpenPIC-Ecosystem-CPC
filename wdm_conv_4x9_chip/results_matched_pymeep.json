@@ -1,0 +1,12 @@
+{
+  "mmi_T": 0.7729,
+  "mmi_EL_dB": 1.129,
+  "mmi_t_dev_s": 317.39,
+  "mmi_t_norm_s": 266.43,
+  "cpl_T_thr": 0.8392,
+  "cpl_T_crs": 0.1544,
+  "cpl_t_dev_s": 119.78,
+  "cpl_t_norm_s": 119.95,
+  "rss_per_rank_mb": 204.6,
+  "total_rss_12ranks_gb": 2.4
+}

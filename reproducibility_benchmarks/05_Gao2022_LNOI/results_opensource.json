@@ -1,0 +1,7 @@
+{
+  "solver": "femwell",
+  "neff_1568nm": 2.05135,
+  "ng_1568nm": 2.33785,
+  "FSR_nm_R100um": 1.674,
+  "elapsed_s": 7.87
+}

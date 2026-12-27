@@ -1,0 +1,7 @@
+{
+  "solver": "femwell + PyMeep 3D MPI",
+  "neff_TE0_400nm": 2.22749,
+  "sbend_T_3D": 0.9964,
+  "t_dev_s": 742.92,
+  "t_norm_s": 675.45
+}

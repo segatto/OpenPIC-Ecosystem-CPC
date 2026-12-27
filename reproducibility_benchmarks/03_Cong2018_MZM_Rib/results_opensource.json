@@ -1,0 +1,11 @@
+{
+  "solver": "femwell",
+  "neff_rib_600_110": 2.66173,
+  "neff_strip_430": 2.30846,
+  "mesh_convergence": {
+    "20nm": 2.66081,
+    "12nm": 2.66173,
+    "8nm": 2.66197
+  },
+  "elapsed_s": 14.85
+}

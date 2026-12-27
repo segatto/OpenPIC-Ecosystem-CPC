@@ -1,0 +1,57 @@
+[
+  {
+    "id": "01",
+    "ref": "B01_SiN_thick",
+    "name": "Thick Si3N4 WG (1500x800 nm)",
+    "metric": "TE0 n_eff",
+    "os_val": 1.82819,
+    "lum_val": 1.82826,
+    "t_os_s": 6.42,
+    "t_lum_s": 2.57,
+    "err_pct": 0.0034
+  },
+  {
+    "id": "02",
+    "ref": "B02_SOI_TM",
+    "name": "SOI Strip WG TM0 (400x220 nm)",
+    "metric": "TM0 n_eff",
+    "os_val": 1.69133,
+    "lum_val": 1.69048,
+    "t_os_s": 0.68,
+    "t_lum_s": 2.34,
+    "err_pct": 0.0501
+  },
+  {
+    "id": "03",
+    "ref": "B03_PN_Mod",
+    "name": "SOI PN-Modulator Rib (500/90 nm)",
+    "metric": "TE0 n_eff",
+    "os_val": 2.56804,
+    "lum_val": 2.57022,
+    "t_os_s": 4.18,
+    "t_lum_s": 2.46,
+    "err_pct": 0.0845
+  },
+  {
+    "id": "04",
+    "ref": "B04_MDM_Asym",
+    "name": "SOI MDM Asym Coupler (450/930 nm)",
+    "metric": "TE0 n_eff",
+    "os_val": 2.7299,
+    "lum_val": 2.72983,
+    "t_os_s": 5.15,
+    "t_lum_s": 2.45,
+    "err_pct": 0.0023
+  },
+  {
+    "id": "05",
+    "ref": "B05_TFLN",
+    "name": "TFLN Ridge WG (1200/300 nm)",
+    "metric": "TE0 n_eff",
+    "os_val": 1.88886,
+    "lum_val": 1.88918,
+    "t_os_s": 1.5,
+    "t_lum_s": 2.64,
+    "err_pct": 0.0171
+  }
+]

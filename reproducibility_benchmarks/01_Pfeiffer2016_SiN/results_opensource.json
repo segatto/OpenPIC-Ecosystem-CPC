@@ -1,0 +1,12 @@
+{
+  "solver": "femwell",
+  "neff_1598nm": 1.88326,
+  "ng_1598nm": 2.11694,
+  "FSR_GHz": 94.701,
+  "mesh_convergence": {
+    "30nm": 1.883239,
+    "20nm": 1.883256,
+    "12nm": 1.883264
+  },
+  "elapsed_s": 77.81
+}

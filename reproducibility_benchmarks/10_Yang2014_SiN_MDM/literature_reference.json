@@ -1,0 +1,27 @@
+{
+  "id": "10",
+  "citation": "Yang et al., Opt. Express 22(18), 22172 (2014)",
+  "doi": "10.1364/oe.22.022172",
+  "platform": "400 nm-Thick Si3N4 3-Mode MDM-WDM",
+  "geometry_um": {
+    "h": 0.4,
+    "w_TE0": 1.0,
+    "w_TE1": 2.25,
+    "w_TE2": 3.5,
+    "gaps_nm": [
+      500,
+      450,
+      400
+    ],
+    "wavelength": 1.55
+  },
+  "published_target": {
+    "phase_matching_widths_um": [
+      1.0,
+      2.25,
+      3.5
+    ],
+    "designed_kappa": 0.8,
+    "source": "Fig. 4(a) & Table 1"
+  }
+}

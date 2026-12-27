@@ -1,0 +1,19 @@
+{
+  "id": "05",
+  "citation": "Gao et al., Chin. Opt. Lett. 20(1), 011902 (2022)",
+  "doi": "10.3788/col202220.011902",
+  "platform": "Thin-Film Lithium Niobate (LNOI, CMP Wedge)",
+  "geometry_um": {
+    "R": 100.0,
+    "h": 0.72,
+    "wedge_deg": 9.0,
+    "ridge_top": 2.11,
+    "ridge_bot": 9.68,
+    "ridge_h": 0.7,
+    "wavelength": 1.568
+  },
+  "published_target": {
+    "FSR_nm": 1.69,
+    "source": "Section 3, p. 3 & Fig. 3(c) (TE_12,736 - TE_12,737)"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "id": "07",
+  "citation": "Qian et al., Opt. Express 14(13), 6020 (2006)",
+  "doi": "10.1364/oe.14.006020",
+  "platform": "0.75 um SOI Rib (0.10 um etch, w=1.6 um) + Air/SU-8 TIR Trench",
+  "geometry_um": {
+    "w": 1.6,
+    "h": 0.75,
+    "etch": 0.1,
+    "D_offset": -0.07,
+    "n_SU8": 1.57,
+    "wavelength": 1.55
+  },
+  "published_target": {
+    "eta_2D_air": 0.988,
+    "eta_2D_SU8": 0.995,
+    "source": "Table 1, p. 6023"
+  }
+}

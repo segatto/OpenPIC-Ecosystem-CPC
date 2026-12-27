@@ -1,0 +1,17 @@
+{
+  "id": "08",
+  "citation": "Zhang et al., Opt. Lett. (2024)",
+  "doi": "10.1364/ol.518392",
+  "platform": "220 nm SOI Passive Add-Drop Microring Resonator",
+  "geometry_um": {
+    "R": 5.0,
+    "w": 0.45,
+    "gap": 0.16,
+    "n_core_2d": 2.84,
+    "n_clad": 1.444
+  },
+  "published_target": {
+    "description": "Passive SOI ADMRR through/drop transfer & spiking neuron FSR/FWHM",
+    "source": "Fig. 1 & Eqs. (1)-(4)"
+  }
+}

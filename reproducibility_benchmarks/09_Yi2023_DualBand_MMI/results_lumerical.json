@@ -1,0 +1,8 @@
+{
+  "solver": "Ansys Lumerical 3D-FDTD",
+  "T_tot_1550nm": 0.9781,
+  "EL_1550nm_dB": 0.106,
+  "T_tot_2000nm": 0.818,
+  "EL_2000nm_dB": 0.883,
+  "elapsed_s": 1650.92
+}

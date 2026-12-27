@@ -1,0 +1,17 @@
+{
+  "id": "03",
+  "citation": "Cong et al., Opt. Lett. 43(3), 403 (2018)",
+  "doi": "10.1364/ol.43.000403",
+  "platform": "220 nm SOI (3 um BOX)",
+  "geometry_um": {
+    "rib_w": 0.6,
+    "h": 0.22,
+    "slab": 0.11,
+    "strip_w": 0.43,
+    "wavelength": 1.55
+  },
+  "published_target": {
+    "description": "Single-mode TE0 rib (600/110 nm) and access channel (430 nm) at 1550 nm",
+    "source": "p. 404"
+  }
+}
